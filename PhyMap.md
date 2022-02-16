@@ -69,7 +69,7 @@
 | A7   | 2   | NO  |       |         |
 | A8   | 2   | NO  |       |         |
 | A9   | 2   | NO  | Chapel <> Box1 |      |
-| A10  | 2   | NO  |       |         |
+| A10  | 2   | NO  | Box2 B13 |         |
 | A11  | 2   | NO  |       |         |
 | A12  | 2   | NO  |       |         |
 | A13  | 2   | NO  |       |         |
@@ -92,9 +92,15 @@
 | B6   | 2   | NO  |       |         |
 | B7   | 2   | NO  |       |         |
 | B8   | 2   | NO  |       |         |
-| B9   | 2   | NO  | Box1 A11|         |
-| B10  | 2   | NO  |       |         |
-| B11  | 2   | NO  |       |         |
-| B12  | 2   | NO  |       |         |
-| B13  | 2   | NO  | Box1 A10|         |
-| B14  | 2   | NO  | Box1 A9 |         |
+| B9   | 2   | NO  | Box1 A11| Chapel-Switch1|
+| B10  | 2   | NO  |         |               |
+| B11  | 2   | NO  | SR      |               |
+| B12  | 2   | NO  | SL      |               |
+| B13  | 2   | NO  | Box1 A10|               |
+| B14  | 2   | NO  | Box1 A9 | BoxSwitch     |
+| SL   | 3   | NO  | Box2 B12|               |
+| SR   | 3   | NO  | Box2 B11|  Builder      |
+
+Box 1: Research Room
+Box 2: Storage Room
+Box 3: Chapel 
